@@ -46,7 +46,7 @@ GitHub Actions에서 빌드와 테스트를 수행하고 Docker 이미지를 Ama
 
 ## 배포 주소
 
-- [https://eungilab.dev/](https://eungilab.dev/)
+- --
 
 ## 기술 스택
 
