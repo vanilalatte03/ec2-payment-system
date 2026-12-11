@@ -44,10 +44,6 @@ PortOne 연동을 통해 외부 PG와의 통신 구조를 이해하고, 웹훅�
 
 GitHub Actions에서 빌드와 테스트를 수행하고 Docker 이미지를 Amazon ECR에 push합니다. 배포 시에는 비활성 EC2 컨테이너를 먼저 갱신한 뒤, 헬스 체크 성공 시 ALB Target Group을 전환하는 Blue-Green 구조를 사용합니다.
 
-## 배포 주소
-
-- [https://eungilab.dev/](https://eungilab.dev/)
-
 ## 기술 스택
 
 ### Backend
